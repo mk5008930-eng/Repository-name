@@ -2,20 +2,168 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <title>وصفاتي</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وصفاتي الجزائرية | أشهى الأطباق التقليدية</title>
   <style>
-    body { font-family: Arial; background: #fdf6e3; padding: 20px; text-align: center; }
-    h1 { color: #8b4513; }
-    .box { background: white; padding: 20px; border-radius: 10px; margin-top: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #fdf6e3; color: #333; line-height: 1.6; padding: 15px; }
+    header { text-align: center; padding: 20px 0; border-bottom: 3px solid #d2691e; margin-bottom: 20px; }
+    header h1 { color: #8b4513; font-size: 1.8em; }
+    header p { color: #666; font-size: 0.9em; margin-top: 5px; }
+    
+    .grid { display: grid; grid-template-columns: 1fr; gap: 15px; }
+    .recipe-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+    .recipe-card img { width: 100%; height: 160px; object-fit: cover; background: #eee; }
+    .recipe-card .content { padding: 15px; flex-grow: 1; display: flex; flex-direction: column; }
+    .recipe-card h2 { color: #d2691e; font-size: 1.2em; margin-bottom: 5px; }
+    .recipe-card .meta { font-size: 0.8em; color: #777; margin-bottom: 10px; }
+    .recipe-card .btn { margin-top: auto; display: inline-block; background: #d2691e; color: #fff; padding: 8px; text-align: center; border-radius: 6px; text-decoration: none; font-size: 0.9em; }
+    footer { text-align: center; padding: 20px 0; color: #999; font-size: 0.8em; border-top: 1px solid #ddd; margin-top: 20px; }
   </style>
 </head>
 <body>
-  <h1>🍲 وصفاتي الجزائرية</h1>
-  <div class="box">
-    <h2>شخشوخة بسكرية</h2>
-    <p>وقت التحضير: 45 دقيقة</p>
-    <p>التكلفة: 400 دج</p>
-    <p>وصفة تقليدية بمكونات بسيطة، جربتها بنفسي.</p>
+
+  <header>
+    <h1>🍲 وصفاتي الجزائرية</h1>
+    <p>أطباق تقليدية أصيلة بتكلفة واضحة وخطوات مبسطة</p>
+  </header>
+
+  <div class="grid">
+    <!-- الوصفة 1 -->
+    <div class="recipe-card">
+      <img src="chakhchoukha.jpg" alt="شخشوخة بسكرية">
+      <div class="content">
+        <h2>شخشوخة بسكرية أصيلة</h2>
+        <p class="meta">⏱ 90 دقيقة | 👥 6 أشخاص</p>
+        <a href="recipe1.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 2 -->
+    <div class="recipe-card">
+      <img src="rechta.jpg" alt="رشتة بالدجاج">
+      <div class="content">
+        <h2>رشتة جزائرية بالدجاج</h2>
+        <p class="meta">⏱ 70 دقيقة | 👥 5 أشخاص</p>
+        <a href="recipe2.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 3 -->
+    <div class="recipe-card">
+      <img src="makrout.jpg" alt="مقروط بالتمر">
+      <div class="content">
+        <h2>مقروط التمر (الغرس)</h2>
+        <p class="meta">⏱ 120 دقيقة | 👥 40 قطعة</p>
+        <a href="recipe3.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+    
+    <!-- الوصفة 4 -->
+    <div class="recipe-card">
+      <img src="tajine.jpg" alt="طاجين الزيتون">
+      <div class="content">
+        <h2>طاجين الزيتون</h2>
+        <p class="meta">⏱ 60 دقيقة | 👥 4 أشخاص</p>
+        <a href="recipe4.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 5 -->
+    <div class="recipe-card">
+      <img src="kooka.jpg" alt="كوكا جزائرية">
+      <div class="content">
+        <h2>كوكا جزائرية بالشكشوكة</h2>
+        <p class="meta">⏱ 90 دقيقة | 👥 6 أشخاص</p>
+        <a href="recipe5.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 6 -->
+    <div class="recipe-card">
+      <img src="kalb.jpg" alt="قلب اللوز">
+      <div class="content">
+        <h2>قلب اللوز</h2>
+        <p class="meta">⏱ 120 دقيقة | 👥 12 قطعة</p>
+        <a href="recipe6.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 7 -->
+    <div class="recipe-card">
+      <img src="berkoukes.jpg" alt="بركوكس بالدجاج">
+      <div class="content">
+        <h2>بركوكس بالدجاج (العيش)</h2>
+        <p class="meta">⏱ 70 دقيقة | 👥 6 أشخاص</p>
+        <a href="recipe7.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 8 -->
+    <div class="recipe-card">
+      <img src="mathoum.jpg" alt="مثوم مرقة بيضاء">
+      <div class="content">
+        <h2>مثوم مرقة بيضاء</h2>
+        <p class="meta">⏱ 50 دقيقة | 👥 4 أشخاص</p>
+        <a href="recipe8.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 9 -->
+    <div class="recipe-card">
+      <img src="baghrir.jpg" alt="بغرير">
+      <div class="content">
+        <h2>بغرير (الغرايف)</h2>
+        <p class="meta">⏱ 40 دقيقة | 👥 20 حبة</p>
+        <a href="recipe9.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 10 -->
+    <div class="recipe-card">
+      <img src="lahm_lahlu.jpg" alt="لحم لحلو">
+      <div class="content">
+        <h2>لحم لحلو (طاجين الحلو)</h2>
+        <p class="meta">⏱ 60 دقيقة | 👥 6 أشخاص</p>
+        <a href="recipe10.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 11 -->
+    <div class="recipe-card">
+      <img src="kaak_naqash.jpg" alt="كعك النقاش">
+      <div class="content">
+        <h2>كعك النقاش</h2>
+        <p class="meta">⏱ 120 دقيقة | 👥 50 حبة</p>
+        <a href="recipe11.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
+    <!-- الوصفة 12 -->
+    <div class="recipe-card">
+      <img src="chtitha.jpg" alt="شطيطحة دجاج">
+      <div class="content">
+        <h2>شطيطحة دجاج</h2>
+        <p class="meta">⏱ 50 دقيقة | 👥 4 أشخاص</p>
+        <a href="recipe12.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+    
+    <!-- الوصفة 13 (طاجين الزيتون مكرر في إجابتك، سنستخدمه كـ وصفة إضافية) -->
+    <div class="recipe-card">
+      <img src="tajine2.jpg" alt="طاجين زيتون تقليدي">
+      <div class="content">
+        <h2>طاجين زيتون تقليدي</h2>
+        <p class="meta">⏱ 60 دقيقة | 👥 4 أشخاص</p>
+        <a href="recipe13.html" class="btn">اقرأ الوصفة</a>
+      </div>
+    </div>
+
   </div>
+
+  <footer>
+    <p>© 2026 وصفاتي الجزائرية — محتوى حقيقي، بلا مبالغة</p>
+  </footer>
+
 </body>
-</html>
+        </html>
